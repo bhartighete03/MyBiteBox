@@ -111,3 +111,124 @@ nav li:last-child a:hover{
     margin-bottom: 10px;
     color: rgb(244, 21, 21);
 }
+.menu-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px;
+    gap:20px;
+}
+
+.card{
+    box-shadow: 0px 10px 5px  gray;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+.card img{
+    width: 100%;
+    object-fit: cover;
+    /* height: 310px; */
+}
+.card button{
+    background: red;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 5px;cursor: pointer;
+}
+.card button:hover
+{background: rgb(148, 11, 11);
+}
+
+.category-icon{
+    display: flex;;
+    gap:20px;
+    padding: 20px;
+    justify-content: center;
+    background: #fff;
+}
+.icon-box{
+    min-width: 100px;
+    text-align: center;
+     transition: 0.3s;
+}
+.icon-box img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid rgb(228, 227, 243);
+    padding :5px;
+   
+}
+.icon-box img:hover{
+    background-color: #0e0e0e;
+    transform:scale(1.1)
+}
+.icon-box p{
+    margin-top: 8px;
+    font-size: 17px;
+}
+.icon-box p:hover{
+    color:red;
+}
+table{
+    width:70%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    margin:auto;
+}
+thead{
+    background: hwb(0 0% 0%);
+    color:#fff;
+}
+th,td{
+    padding:10px;
+    text-align: center;
+}
+tbody tr{
+    border-bottom: 1px solid #726a6a;
+}
+.item{
+    display: flex;
+    align-items: center;gap:16px
+}
+.remove{
+    background: red;
+    color:white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.remove:hover{
+    background: rgb(234, 13, 13);
+}
+.grandtotal td{
+    font-size: 19px;
+    font-weight: bold;
+}
+.grandtotal button{
+   
+    background: red;
+    color:white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.qty-box button{
+    background: red;
+    color:white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.qty-box span{
+    font-weight: bold;
+     font-size: 16px;
+     text-align: center;
+}
